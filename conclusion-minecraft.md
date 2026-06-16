@@ -10,7 +10,7 @@
 
 ***
 
-Claude was the clear winner from start to the beginning. It implemented simple 
+Claude was the clear winner from start to the beginning. It implemented simple unsuccessful crafting but added simple cave generation. Although animals weren't even as good as in codex but day-night cycle as well as simple hunger system work. It added sound effects and was the only AI that implemented successful biome generation and creative mode flying. (_**Note that although the progress was huge, it ran out of free tokens in the middle and it wrote a bit too much code(although it didn't lag)**_) 
 
 
 ***
