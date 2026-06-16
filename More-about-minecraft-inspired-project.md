@@ -1,5 +1,7 @@
 All the tasks are done in the free editions of AIs
 
+### **Prompt is inspired by competition video on YouTube by Byte AI**
+
 
 ***
 
