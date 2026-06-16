@@ -2,6 +2,8 @@
 
 * Chatgpt https://arsenii13.github.io/ai-competition/chatgpt.html
 * Claude https://arsenii13.github.io/ai-competition/claude.html (**We are working on upgrading web support as well as completing the final part**)
+* Codex https://arsenii13.github.io/ai-competition/Minecraft-web-pc/codex/index.html
+* Github Copilot https://arsenii13.github.io/ai-competition/Minecraft-web-pc/githubcopilot/index.html (**It messed up a lot so the game is mostly unplayable**)
 
 
 
