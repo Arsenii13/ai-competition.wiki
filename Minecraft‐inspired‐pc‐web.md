@@ -7,4 +7,4 @@
 
 
 
-**More about the project: **
+**More about the project:**
