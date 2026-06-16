@@ -4,7 +4,7 @@
 * Claude https://arsenii13.github.io/ai-competition/Minecraft-web-pc/claude.html (**There may be some problems on the web**)
 * Codex https://arsenii13.github.io/ai-competition/Minecraft-web-pc/codex/index.html
 * Github Copilot https://arsenii13.github.io/ai-competition/Minecraft-web-pc/githubcopilot/index.html (**It messed up a lot so the game is mostly unplayable**)
-* Deepseek https://arsenii13.github.io/ai-competition/Minecraft-web-pc/deepseek.html
+* Deepseek https://arsenii13.github.io/ai-competition/Minecraft-web-pc/deepseek/index.html
 * Canva AI https://arsenii13.github.io/ai-competition/Minecraft-web-pc/canvaai.html
 
 
