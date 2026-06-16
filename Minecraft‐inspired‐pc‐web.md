@@ -6,7 +6,7 @@
 * Github Copilot https://arsenii13.github.io/ai-competition/Minecraft-web-pc/githubcopilot/index.html (**It messed up a lot so the game is mostly unplayable**)
 
 
-[**Conclusion and results**](https://github.com/Arsenii13/ai-competition/wiki/conclusion-minecraft.html)
+[**Conclusion and results**](https://github.com/Arsenii13/ai-competition/wiki/conclusion-minecraft)
 
 
 [**More about the project:**](https://github.com/Arsenii13/ai-competition/wiki/More-about-minecraft-inspired-project)
