@@ -19,7 +19,7 @@ Codex looked bad from the beginning. It only had a floating island and messed up
 
 ***
  
-Canva AI made huge progress. I thought it would perform badly because it's made for design, not programming. But it performed pretty well. It messed up biome generation but it did something none did. It added the best cave generation as well as bedrock.
+Canva AI made huge progress. I thought it would perform badly because it's made for design, not programming. But it performed pretty well. It messed up biome generation but it did something none did. It added the best cave generation.
 
 ***
 
