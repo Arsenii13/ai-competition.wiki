@@ -9,4 +9,4 @@
 
 
 
-**More about the project:**
+[**More about the project:**](https://github.com/Arsenii13/ai-competition/wiki/More-about-minecraft-inspired-project)
